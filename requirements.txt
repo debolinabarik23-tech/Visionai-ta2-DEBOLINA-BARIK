@@ -1,0 +1,20 @@
+# Web API
+flask>=3.0
+flask-cors>=4.0
+
+# Deep learning / NLP
+torch>=2.1
+torchvision>=0.16
+transformers>=4.40        # tested with 5.24
+tqdm>=4.66
+
+# Image processing
+pillow>=10.0
+opencv-python-headless>=4.8
+numpy>=1.24
+
+# Evaluation (BLEU / METEOR)
+nltk>=3.8
+
+# Tests
+pytest>=7.0
